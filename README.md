@@ -17,20 +17,22 @@ CATS is a stochastic, agent-based R simulation of interactions between T-cells w
 - Tracks external antigen stimulation periods, T-cell activation, cytokine levels, and cancer-cell kills.
 - Includes a Shiny interface for adjusting parameters and viewing results.
 
+
+## Graphical summary
 <p align="center">
   <img src="model_overview.svg" alt="model overview" height="300">
 </p>
 
-**Figure. CATS model overview.** T cells encounter cancer cells expressing tumor antigen A, viral antigen B, both antigens, or neither. Antigen-specific and cross-reactive recognition can activate T cells and lead to cancer-cell killing.
+**CATS model overview.** T cells encounter cancer cells expressing tumor antigen A, viral antigen B, both antigens, or neither. Antigen-specific and cross-reactive recognition can activate T cells and lead to cancer-cell killing.
 
+## GUI interface
 <p align="center">
   <img
     src="shiny_app_screenshot.png"
-    alt="Screenshot of the CATS Shiny app, showing simulation settings and output plots"
-    height="300">
+    alt="Screenshot of the CATS Shiny app, showing simulation settings and output plots">
 </p>
 
-**GUI interface** CATS Shiny app interface for setting simulation parameters and viewing cancer-cell, T-cell, cytokine, and killing results.
+**GUI interface.** CATS Shiny app interface for setting simulation parameters and viewing cancer-cell, T-cell, cytokine, and killing results.
 
 ## Repository files
 - `model.R` — base simulation model and default parameters.
