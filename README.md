@@ -39,3 +39,10 @@ CATS is a stochastic, agent-based R simulation of interactions between T-cells w
 - `app.R` —Graphical User Shiny interface for configuring and running the simulation.
 - `cmd_run.R` —Command line code for running many simulations and replicates.
 - `realtime_plots.R` and `Tcellratio_plots.R` —Code to plot endpoint and longitudinal interaction results.
+
+## Citation
+If you use CATS in your work, please cite the following:
+
+Darshak K. Bhatt
+Cross reactivity in Antigen T cell interactionS (CATS) model
+December 2026
