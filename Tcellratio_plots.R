@@ -1,3 +1,13 @@
+############################################################
+# CATS
+# Cross reactivity in Antigen T cell interactionS
+# T cell ratio plots
+# Created by Darshak Bhatt
+# Copyright (c) 2026 Darshak Bhatt
+# Licensed under the MIT License.
+# See the LICENSE file in the repository root for details.
+############################################################
+
 library(tidyverse)
 
 results <- read_csv("all_simulation_replicates.csv", show_col_types = FALSE)
