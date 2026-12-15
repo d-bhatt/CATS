@@ -1,3 +1,13 @@
+############################################################
+# CATS
+# Cross reactivity in Antigen T cell interactionS
+# CMD model to run replicate simulations
+# Created by Darshak Bhatt
+# Copyright (c) 2026 Darshak Bhatt
+# Licensed under the MIT License.
+# See the LICENSE file in the repository root for details.
+############################################################
+
 library(tidyverse)
 
 base_script <- "model.R"
