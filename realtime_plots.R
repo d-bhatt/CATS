@@ -8,6 +8,11 @@
 # See the LICENSE file in the repository root for details.
 ############################################################
 
+#Read output file
+library(tidyverse)
+results <- read_csv("all_simulation_replicates.csv", show_col_types = FALSE)
+
+
 # ------------------------------------------------------------
 # SUMMARIZE REPLICATES WITH 95% T-BASED CONFIDENCE INTERVALS
 # ------------------------------------------------------------
@@ -50,7 +55,7 @@ facet_by_factor_and_scenario <- function() {
 # CANCER COUNTS BY CELL TYPE
 # ------------------------------------------------------------
 
-cancer_summary <- combined_results %>%
+cancer_summary <- results %>%
   select(
     kill_probability,
     cytokine_kill_factor,
@@ -139,7 +144,7 @@ p1 <- ggplot(
 # T-CELL POPULATIONS
 # ------------------------------------------------------------
 
-tcell_summary <- combined_results %>%
+tcell_summary <- results %>%
   select(
     kill_probability,
     cytokine_kill_factor,
@@ -216,7 +221,7 @@ p2 <- ggplot(
 # DAILY KILLS
 # ------------------------------------------------------------
 
-kills_summary <- summarise_ci(combined_results, "kills")
+kills_summary <- summarise_ci(results, "kills")
 
 p3 <- ggplot(
   kills_summary,
@@ -253,7 +258,7 @@ p3 <- ggplot(
 # TOTAL CYTOKINE
 # ------------------------------------------------------------
 
-cytokine_summary <- summarise_ci(combined_results, "cytokine")
+cytokine_summary <- summarise_ci(results, "cytokine")
 
 p4 <- ggplot(
   cytokine_summary,
